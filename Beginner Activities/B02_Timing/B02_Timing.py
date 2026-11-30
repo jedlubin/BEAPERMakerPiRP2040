@@ -7,7 +7,7 @@
 # Requires: Maker_Pi.py board module file
 # ================================================================================
 
-# IMPORTANT: Copy Maker_Pi.py into your Maker Pi board.
+# IMPORTANT: Copy Maker_Pi.py onto your Maker Pi board.
 import Maker_Pi as makerpi  # Set up Maker Pi
 
 import time  # Import time functions

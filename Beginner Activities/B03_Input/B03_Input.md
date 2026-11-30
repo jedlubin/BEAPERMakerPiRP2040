@@ -2,7 +2,7 @@
 ## Starter Program
 ```python
 
-# IMPORTANT: Copy Maker_Pi.py into your Maker Pi board.
+# IMPORTANT: Copy Maker_Pi.py onto your Maker Pi board.
 import Maker_Pi as makerpi  # Set up BEAPER Pico I/O
 
 import time

@@ -1,7 +1,7 @@
 # Activity B01: Output
 ## Starter Program
 ```python
-# IMPORTANT: Copy Maker_Pi.py into your Raspberry Pi Pico.
+# IMPORTANT: Copy Maker_Pi.py onto your Maker Pi board.
 import Maker_Pi as makerpi  # Set up Maker Pi
 
 # Turn on one LED

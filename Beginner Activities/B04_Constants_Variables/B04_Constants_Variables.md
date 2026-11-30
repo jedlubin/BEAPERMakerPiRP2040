@@ -1,7 +1,7 @@
 # Activity B04: Constants and Variables
 ## Starter Program
 ```python
-# IMPORTANT: Copy Maker_Pi.py into your Maker Pi board.
+# IMPORTANT: Copy Maker_Pi.py onto your Maker Pi board.
 import Maker_Pi as makerpi  # Set up Maker Pi
 
 import time
@@ -182,7 +182,7 @@ The ```switch_gp21_pressed``` variable is assigned using this statement:
 
 Example code:
 ```python
-switch_gp21_pressed = (beaper.SWITCH_GP21.value() == 0)
+switch_gp21_pressed = (makerpi.SWITCH_GP21.value() == 0)
 ```
 ```SWITCH_GP21``` is read and compared with ```0``` because it is wired as an
 active-low input. If ```SWITCH_GP21``` reads ```0```, the expression evaluates to ```True```
